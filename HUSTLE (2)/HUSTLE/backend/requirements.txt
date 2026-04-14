@@ -1,0 +1,14 @@
+flask
+flask-cors
+requests
+Pillow
+pyttsx3
+SpeechRecognition
+PyAudio
+pyautogui
+AppOpener
+python-dotenv
+PyQt5
+edge-tts
+pygame
+pygetwindow
